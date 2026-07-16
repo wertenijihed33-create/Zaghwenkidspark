@@ -1,0 +1,6 @@
+{
+  "name": "Zaghouan Kids Park",
+  "description": "Site officiel de Zaghouan Kids Park, comprenant le parc d'attractions pour enfants et le menu du café pour les parents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
